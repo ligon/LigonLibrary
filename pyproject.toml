@@ -36,7 +36,7 @@ classifiers = [
 ]
 dependencies = [
     "pandas>=2.3.1",
-    "google-auth-oauthlib>=1.2.2",
+    "google-auth-oauthlib>=1.6.0",
     "thefuzz>=0.22.1",
     "google-api-python-client>=2.178.0",
     "gspread>=5.12.0",
